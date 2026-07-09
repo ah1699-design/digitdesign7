@@ -1223,12 +1223,12 @@ if (hp === 30 && failedQuestions.length === 0) {
     // 全域搜尋所有卡包找到 p2_god
     let godCardMaster = null;
     for (let key in cardPacks) {
-        let found = cardPacks[key].cards.find(c => c.id === "p2_god");
+        let found = cardPacks[key].cards.find(c => c.id === "p1_god");
         if (found) { godCardMaster = found; break; }
     }
     
     if (godCardMaster) {
-        let existingGodCard = currentCollection.find(c => c.id === "p2_god");
+        let existingGodCard = currentCollection.find(c => c.id === "p1_god");
         if (existingGodCard) {
             existingGodCard.count += 1; // 如果已經有了，就 +1
             alert("🏆 完美通關！【頂級神人】神卡數量已累積 +1！");
